@@ -8,6 +8,7 @@ group: news
 ---
 
 <div class="year-nav">
+  <a href="#year-2027" class="year-link">2027</a>
   <a href="#year-2026" class="year-link">2026</a>
   <a href="#year-2025" class="year-link">2025</a>
   <a href="#year-2024" class="year-link">2024</a>
@@ -15,6 +16,18 @@ group: news
 </div>
 
 <div class="timeline">
+
+<div class="timeline-year" id="year-2027">2027</div>
+
+<div class="timeline-item service">
+  <div class="timeline-icon">
+    <img src="{{ "/resources/images/icon-memo.svg" | prepend: site.baseurl }}" alt="PC">
+  </div>
+  <div class="timeline-date">January 2027</div>
+  <div class="timeline-content">
+    I return to the program committee of the <a href="https://2027.msrconf.org/track/msr-2027-industry-track">MSR 2027 Industry Track</a> for a third year. The track, now in its sixth edition, brings researchers and practitioners together on the use of data from software repositories in practice.
+  </div>
+</div>
 
 <div class="timeline-year" id="year-2026">2026</div>
 
