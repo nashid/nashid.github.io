@@ -18,7 +18,7 @@
     <meta property="og:site_name" content="{{ site.title }}" />
     <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}" />
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}" />
-    {% if page.summary %}<meta property="og:description" content="{{ page.summary }}" />{% endif %}
+    <meta property="og:description" content="{{ page.summary | default: site.description }}" />
     {% if page.image %}
     <meta property="og:image" content="{{ page.image | prepend: site.baseurl | prepend: site.url }}" />
     <meta name="twitter:card" content="summary_large_image" />
